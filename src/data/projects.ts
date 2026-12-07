@@ -86,6 +86,32 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "rhythm-game",
+    title: "Rhythm Game",
+    categories: ["Frontend"],
+    year: 2026,
+    summary:
+      "Ett rytmspel där spelaren ska träffa noter i takt med musiken och samla poäng genom precisa knapptryckningar.",
+    description:
+      "Ett interaktivt rytmspel byggt med React och TypeScript. Spelet analyserar ljudfiler för att uppskatta låtens BPM och genererar noter som faller i takt med musiken. Spelaren kan välja mellan olika svårighetsgrader, spela med förvalda låtar eller ladda upp egna MP3-filer. Under spelets gång registreras träffsäkerhet, poäng, kombinationer och spelarens hälsa.",
+    role: "Ensam utvecklare. Ansvarade för design och implementation av hela applikationen.",
+    features: [
+      "Spela med förvalda låtar eller ladda upp egna ljudfiler",
+      "Analysera ljudfiler med Web Audio API för att uppskatta BPM",
+      "Automatisk generering av noter utifrån låtens tempo",
+      "Tre svårighetsgrader: Easy, Medium och Hard",
+      "Spela med piltangenterna eller genom att klicka på knapparna",
+      "Poängsystem med PERFECT-, GOOD- och MISS-bedömningar",
+      "Kombinationssystem med poängmultiplikator",
+      "Hälsosystem som påverkas av missade noter",
+      "Resultatskärm med slutpoäng, högsta kombo och träffstatistik",
+      "Möjlighet att spela om eller välja en annan låt",
+    ],
+    tech: ["React 19", "TypeScript", "Vite", "SCSS", "Web Audio API"],
+    liveUrl: "https://tacokrydda.github.io/rhythm_games_app/",
+    repoUrl: "https://github.com/TacoKrydda/rhythm_games_app",
+  },
+  {
     slug: "whack-a-mole",
     title: "Whack-a-Mole",
     categories: ["Frontend"],
