@@ -110,6 +110,20 @@ export const projects: Project[] = [
     tech: ["React 19", "TypeScript", "Vite", "SCSS", "Web Audio API"],
     liveUrl: "https://tacokrydda.github.io/rhythm_games_app/",
     repoUrl: "https://github.com/TacoKrydda/rhythm_games_app",
+    thumbnail: {
+      src: "/projects/rhythm_games_app/rhythm.gif",
+      alt: "gif på rhythm_games_app",
+    },
+    images: [
+      {
+        src: "projects/rhythm_games_app/rhythm1.png",
+        alt: "bild på rhythm_games_app",
+      },
+      {
+        src: "projects/rhythm_games_app/rhythm2.png",
+        alt: "bild på rhythm_games_app",
+      },
+    ],
   },
   {
     slug: "whack-a-mole",
