@@ -107,7 +107,7 @@ export const projects: Project[] = [
       "Resultatskärm med slutpoäng, högsta kombo och träffstatistik",
       "Möjlighet att spela om eller välja en annan låt",
     ],
-    tech: ["React 19", "TypeScript", "Vite", "SCSS", "Web Audio API"],
+    tech: ["React", "TypeScript", "Vite", "SCSS", "Web Audio API"],
     liveUrl: "https://tacokrydda.github.io/rhythm_games_app/",
     repoUrl: "https://github.com/TacoKrydda/rhythm_games_app",
     thumbnail: {
