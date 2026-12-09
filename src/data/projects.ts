@@ -365,7 +365,7 @@ export const projects: Project[] = [
       "GitHub Pages",
     ],
 
-    repoUrl: "https://tacokrydda.github.io/",
+    repoUrl: "https://github.com/TacoKrydda/tacokrydda.github.io.git",
     thumbnail: {
       src: "/projects/portfolio_app/thumbnail.gif",
       alt: "gif på portfolio sidan",
