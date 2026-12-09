@@ -5,7 +5,7 @@ const portrait = {
   alt: "Porträtt av Jonathan Berhane",
   width: 400,
   height: 500,
-  caption: "Jonathan, vid skrivbordet för det mesta.",
+  caption: "A wild Jonathan appeared!",
 };
 
 const facts = [
